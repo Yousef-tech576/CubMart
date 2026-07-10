@@ -108,9 +108,22 @@ body {
 /* ----------------------navbar----------------------- */
 nav {
   background-color: var(--main);
+  min-height: 70px;
+
   display: flex;
+  align-items: center;
   padding: 10px 4.5rem !important;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.container-fluid {
+  display: flex;
+  align-items: center;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
 }
 
 .text-hover:hover {
@@ -273,7 +286,7 @@ nav {
 }
 
 .shop-header {
-  padding: 0 60px;
+  padding: 10px 30px;
 
   background: rgba(255, 255, 255, 0.12);
   backdrop-filter: blur(15px);
@@ -678,4 +691,33 @@ nav {
   .footer h4 {
     margin-bottom: 15px;
   }
+}
+
+/* -----------Responsive----------- */
+@media (max-width: 500px) {
+  .nav {
+    padding: 10px 2.5rem !important;
+  }
+  .hero {
+    padding: 8rem 2.5rem;
+  }
+  .shop-reason,
+  .main-section {
+    padding: 20px 30px;
+  }
+  .featured-products, .spotlight {
+    padding: 20px 30px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    justify-items: center;
+  }
+  .spotlight {
+    gap: 15px;
+  }
+  .item-card, .spot-card{
+    width: 100%;
+  }
+  .section-sub-title {
+    margin-right: auto;
+  }
+
 }
